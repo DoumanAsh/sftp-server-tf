@@ -2,6 +2,8 @@
 
 Simple module to prepare SFTP server accessible via both SFTP and HTTP interfaces for deployment in kubernetes cluster
 
+It relies on my docker image [nginx-sftp](https://github.com/DoumanAsh/nginx-sftp) which has a very low overhead in itself
+
 ## Usage
 
 ```terraform

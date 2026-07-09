@@ -87,7 +87,7 @@ resource "kubernetes_deployment_v1" "sftp_http_server" {
       spec {
         container {
           name  = var.deployment_name
-          image = "docker.io/douman/nginx-sftp:3.23"
+          image = "docker.io/douman/nginx-sftp:3.24"
 
           port {
             container_port = var.http_ext_port
