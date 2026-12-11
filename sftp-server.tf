@@ -73,6 +73,9 @@ resource "kubernetes_deployment_v1" "sftp_http_server" {
   }
   spec {
     replicas = 1
+    strategy {
+      type = "Recreate"
+    }
     selector {
       match_labels = {
         app = var.deployment_name
@@ -87,7 +90,7 @@ resource "kubernetes_deployment_v1" "sftp_http_server" {
       spec {
         container {
           name  = var.deployment_name
-          image = "docker.io/douman/nginx-sftp:3.24"
+          image = "docker.io/douman/nginx-sftp:3.25"
 
           port {
             container_port = var.http_ext_port
